@@ -17,7 +17,7 @@
 | 8 | Move all zeros to the end | Intermediate | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) |
 | 9 | Check if an array is a palindrome | Basic | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) |
 | 10 | Find the intersection of two arrays | Basic | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) |
-| 17 | Count distinct elements | Basic | [Number of Distinct Islands](https://leetcode.com/problems/count-distinct-numbers-on-board/description/) |
+| 17 | Count distinct elements | Basic | [ Count Distinct Numbers on Board](https://leetcode.com/problems/count-distinct-numbers-on-board/description/) |
 | 11 | Find the union of two arrays | Basic | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) |
 | 12 | Check if array contains duplicates | Basic | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) |
 | 13 | Find the missing number in a range (1 to N) | Basic | [Missing Number](https://leetcode.com/problems/missing-number/) |

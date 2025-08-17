@@ -17,13 +17,13 @@
 | 8 | Move all zeros to the end | Intermediate | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) |
 | 9 | Check if an array is a palindrome | Basic | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) |
 | 10 | Find the intersection of two arrays | Basic | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) |
+| 17 | Count distinct elements | Basic | [Number of Distinct Islands](https://leetcode.com/problems/count-distinct-numbers-on-board/description/) |
 | 11 | Find the union of two arrays | Basic | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) |
 | 12 | Check if array contains duplicates | Basic | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) |
 | 13 | Find the missing number in a range (1 to N) | Basic | [Missing Number](https://leetcode.com/problems/missing-number/) |
 | 14 | Count frequency of each element in array | Intermediate | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) |
 | 15 | Flatten a nested array | Intermediate | [Flatten Nested List Iterator](https://leetcode.com/problems/flatten-nested-list-iterator/) |
 | 16 | Find peak element in array | Intermediate | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) |
-| 17 | Count distinct elements | Intermediate | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) |
 | 18 | Merge overlapping intervals | Intermediate | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) |
 
 ## ***📄 Strings***

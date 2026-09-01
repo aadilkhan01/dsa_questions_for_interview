@@ -8,7 +8,7 @@
 | **No** | **Question** | **Category** | **LeetCode Link** |
 |--------|--------------|--------------|------------------|
 | 1 | Reverse an array | Basic | [Reverse String](https://leetcode.com/problems/reverse-string/) |
-| 2 | Find duplicate elements in an array | Basic | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) |
+| 2 | Find duplicate elements in an array | Intermediate | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) |
 | 3 | Remove duplicate elements from an array | Basic | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 | 4 | Find the first non-repeating number in an array | Intermediate | [Single Number](https://leetcode.com/problems/single-number/) |
 | 5 | Rotate an array to the left/right by k steps | Intermediate | [Rotate Array](https://leetcode.com/problems/rotate-array/) |
